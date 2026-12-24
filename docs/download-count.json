@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "label": "downloads",
-  "message": "167",
+  "message": "169",
   "color": "2F78D0",
   "cacheSeconds": 3600,
-  "setup": 105,
+  "setup": 107,
   "portable": 62
 }
